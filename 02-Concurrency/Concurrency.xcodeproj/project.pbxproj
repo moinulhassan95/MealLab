@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02BB8965F61E6846E63AC664 /* ConcurrencyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDCC3C082AD6FE604581EC34 /* ConcurrencyView.swift */; };
+		702C027732A4E8FCF80B5A88 /* MealLabCore in Frameworks */ = {isa = PBXBuildFile; productRef = E84C3A6B88192E3E711CCB04 /* MealLabCore */; };
+		826AE941E7859206D6BA6A73 /* ConcurrencyViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DAED4D2C3C02FCD998D8127 /* ConcurrencyViewModelTests.swift */; };
+		A16643CC92CF37528875D0BC /* ConcurrencyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4592DBB0EADEDAEFC67446 /* ConcurrencyApp.swift */; };
+		CDD8978AACF604364213BE70 /* ConcurrencyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1B02DA2DEFBC1BDF6A7246 /* ConcurrencyViewModel.swift */; };
+		FA8EB5E4DE06F579780866EB /* WeekPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8978008A93B023A59E1F9D8A /* WeekPlanner.swift */; };
+		FC1B7E3E97ADF743C0636397 /* MealLabCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4E2AA285012BEBA8BB57FB13 /* MealLabCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		40C37696069195E0B7770AE8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2DF98A95310A88DCC60B7A3B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EF95DFC449289D1E95BB918C;
+			remoteInfo = Concurrency;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D1B02DA2DEFBC1BDF6A7246 /* ConcurrencyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcurrencyViewModel.swift; sourceTree = "<group>"; };
+		2983E3D9A52EAAAD8C43A961 /* 00-MealLabCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "00-MealLabCore"; path = "../00-MealLabCore"; sourceTree = SOURCE_ROOT; };
+		4820578822BCA55C3D268F51 /* ConcurrencyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ConcurrencyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		83E30FB6C1866D3E1F29FC6A /* Concurrency.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Concurrency.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8978008A93B023A59E1F9D8A /* WeekPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekPlanner.swift; sourceTree = "<group>"; };
+		8DAED4D2C3C02FCD998D8127 /* ConcurrencyViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcurrencyViewModelTests.swift; sourceTree = "<group>"; };
+		CDCC3C082AD6FE604581EC34 /* ConcurrencyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcurrencyView.swift; sourceTree = "<group>"; };
+		FE4592DBB0EADEDAEFC67446 /* ConcurrencyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcurrencyApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4C5B4DC716B763BEDB3745DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC1B7E3E97ADF743C0636397 /* MealLabCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3053DB61BC2AC3430F1446B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				702C027732A4E8FCF80B5A88 /* MealLabCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0243806ABC14C5A862C6EEF0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83E30FB6C1866D3E1F29FC6A /* Concurrency.app */,
+				4820578822BCA55C3D268F51 /* ConcurrencyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0427D818DC0D2DA2D63C74CE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				FE4592DBB0EADEDAEFC67446 /* ConcurrencyApp.swift */,
+				CDCC3C082AD6FE604581EC34 /* ConcurrencyView.swift */,
+				1D1B02DA2DEFBC1BDF6A7246 /* ConcurrencyViewModel.swift */,
+				8978008A93B023A59E1F9D8A /* WeekPlanner.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5CCD8B894D1E9D6572304EE1 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2983E3D9A52EAAAD8C43A961 /* 00-MealLabCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		7AF85A59C685528E6A5EF8C5 = {
+			isa = PBXGroup;
+			children = (
+				5CCD8B894D1E9D6572304EE1 /* Packages */,
+				0427D818DC0D2DA2D63C74CE /* Sources */,
+				8CF6D7E82AB3FD5C19061CE1 /* Tests */,
+				0243806ABC14C5A862C6EEF0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8CF6D7E82AB3FD5C19061CE1 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				8DAED4D2C3C02FCD998D8127 /* ConcurrencyViewModelTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DF3009AC6A662143B5D53D75 /* ConcurrencyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1A8E023DEF3FF0488980BBC /* Build configuration list for PBXNativeTarget "ConcurrencyTests" */;
+			buildPhases = (
+				641EEB9684B613DE31263583 /* Sources */,
+				E3053DB61BC2AC3430F1446B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9576ED306751B902B7CE5A74 /* PBXTargetDependency */,
+			);
+			name = ConcurrencyTests;
+			packageProductDependencies = (
+				E84C3A6B88192E3E711CCB04 /* MealLabCore */,
+			);
+			productName = ConcurrencyTests;
+			productReference = 4820578822BCA55C3D268F51 /* ConcurrencyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EF95DFC449289D1E95BB918C /* Concurrency */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EF8DBEBB4DC4BAD4874CAE0 /* Build configuration list for PBXNativeTarget "Concurrency" */;
+			buildPhases = (
+				2E9202626083580060D988F7 /* Sources */,
+				4C5B4DC716B763BEDB3745DA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Concurrency;
+			packageProductDependencies = (
+				4E2AA285012BEBA8BB57FB13 /* MealLabCore */,
+			);
+			productName = Concurrency;
+			productReference = 83E30FB6C1866D3E1F29FC6A /* Concurrency.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2DF98A95310A88DCC60B7A3B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 9FCBDAA013F5AA56FCDC1321 /* Build configuration list for PBXProject "Concurrency" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7AF85A59C685528E6A5EF8C5;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AFB852899A800F7B2E3EF47D /* XCLocalSwiftPackageReference "../00-MealLabCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0243806ABC14C5A862C6EEF0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EF95DFC449289D1E95BB918C /* Concurrency */,
+				DF3009AC6A662143B5D53D75 /* ConcurrencyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E9202626083580060D988F7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A16643CC92CF37528875D0BC /* ConcurrencyApp.swift in Sources */,
+				02BB8965F61E6846E63AC664 /* ConcurrencyView.swift in Sources */,
+				CDD8978AACF604364213BE70 /* ConcurrencyViewModel.swift in Sources */,
+				FA8EB5E4DE06F579780866EB /* WeekPlanner.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		641EEB9684B613DE31263583 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				826AE941E7859206D6BA6A73 /* ConcurrencyViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9576ED306751B902B7CE5A74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EF95DFC449289D1E95BB918C /* Concurrency */;
+			targetProxy = 40C37696069195E0B7770AE8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		21ECE465E04763AB9D518923 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		756E3D7D11E858689C3D8E0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7C4A02DC198F808F3B2823AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.concurrency.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Concurrency.app/Concurrency";
+			};
+			name = Release;
+		};
+		94CD985B4593B64575EC8797 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.concurrency;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CA32242F85704607B36E6C49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.concurrency.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Concurrency.app/Concurrency";
+			};
+			name = Debug;
+		};
+		E347E8DCCFC6E5CC92B63D89 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.concurrency;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8EF8DBEBB4DC4BAD4874CAE0 /* Build configuration list for PBXNativeTarget "Concurrency" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E347E8DCCFC6E5CC92B63D89 /* Debug */,
+				94CD985B4593B64575EC8797 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9FCBDAA013F5AA56FCDC1321 /* Build configuration list for PBXProject "Concurrency" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				21ECE465E04763AB9D518923 /* Debug */,
+				756E3D7D11E858689C3D8E0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C1A8E023DEF3FF0488980BBC /* Build configuration list for PBXNativeTarget "ConcurrencyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA32242F85704607B36E6C49 /* Debug */,
+				7C4A02DC198F808F3B2823AF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AFB852899A800F7B2E3EF47D /* XCLocalSwiftPackageReference "../00-MealLabCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../00-MealLabCore";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4E2AA285012BEBA8BB57FB13 /* MealLabCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MealLabCore;
+		};
+		E84C3A6B88192E3E711CCB04 /* MealLabCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MealLabCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2DF98A95310A88DCC60B7A3B /* Project object */;
+}

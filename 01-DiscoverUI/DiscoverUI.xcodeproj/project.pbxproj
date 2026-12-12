@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		157449405BC079B44E4D6E8F /* DiscoverViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D022EE610F75316D04DD6158 /* DiscoverViewModelTests.swift */; };
+		39BB347EBD838027C6724564 /* MealLabCore in Frameworks */ = {isa = PBXBuildFile; productRef = D4724EA19F044968E4DD0419 /* MealLabCore */; };
+		58F2792009832F048ED18743 /* DiscoverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244C1324057837141C35B78F /* DiscoverApp.swift */; };
+		5BBCDD0C0E312880ADDC5C5D /* MealLabCore in Frameworks */ = {isa = PBXBuildFile; productRef = A9A8E6C202D53A916FA5A055 /* MealLabCore */; };
+		92300DD2A38C148F8500C70A /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A26F22A7B6231DBDD9ABE80 /* DiscoverView.swift */; };
+		B64653BFE0FEF80DB01C6E2C /* DiscoverViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3828EAF0E94EB98AE4CCAEDA /* DiscoverViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		101E7CBC086D3621BD7053A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9B6DE0B24A615691BAAC6381 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CFD737C247F3A87655AF4B66;
+			remoteInfo = DiscoverUI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A26F22A7B6231DBDD9ABE80 /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
+		22CD8B5C3809FF660F8CE046 /* DiscoverUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DiscoverUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		244C1324057837141C35B78F /* DiscoverApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverApp.swift; sourceTree = "<group>"; };
+		3828EAF0E94EB98AE4CCAEDA /* DiscoverViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverViewModel.swift; sourceTree = "<group>"; };
+		BC4CC7FA8FC6666E65467A1D /* 00-MealLabCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "00-MealLabCore"; path = "../00-MealLabCore"; sourceTree = SOURCE_ROOT; };
+		D022EE610F75316D04DD6158 /* DiscoverViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverViewModelTests.swift; sourceTree = "<group>"; };
+		DC04242A975C45FA7B49C508 /* DiscoverUI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DiscoverUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		097B85D92DBD57AE1CAD3608 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39BB347EBD838027C6724564 /* MealLabCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25590D5806210D412C982494 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BBCDD0C0E312880ADDC5C5D /* MealLabCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		15C51EEC498A5428585A03B0 = {
+			isa = PBXGroup;
+			children = (
+				AAF00A6F3B4F79591E94F13D /* Packages */,
+				DE98F739B32DA8F7B8D1EDF2 /* Sources */,
+				D835C1209CD1EBF54B9B08A4 /* Tests */,
+				30E12B6265BD2F8DB3D187F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		30E12B6265BD2F8DB3D187F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC04242A975C45FA7B49C508 /* DiscoverUI.app */,
+				22CD8B5C3809FF660F8CE046 /* DiscoverUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAF00A6F3B4F79591E94F13D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BC4CC7FA8FC6666E65467A1D /* 00-MealLabCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		D835C1209CD1EBF54B9B08A4 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				D022EE610F75316D04DD6158 /* DiscoverViewModelTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		DE98F739B32DA8F7B8D1EDF2 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				244C1324057837141C35B78F /* DiscoverApp.swift */,
+				0A26F22A7B6231DBDD9ABE80 /* DiscoverView.swift */,
+				3828EAF0E94EB98AE4CCAEDA /* DiscoverViewModel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2BE0A8396BC21CCDC325BD1D /* DiscoverUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25FAA0594B7DD4A9DDD456C5 /* Build configuration list for PBXNativeTarget "DiscoverUITests" */;
+			buildPhases = (
+				9493E03247185081682C4BC8 /* Sources */,
+				25590D5806210D412C982494 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1253D9A5E05CD8051F6697AD /* PBXTargetDependency */,
+			);
+			name = DiscoverUITests;
+			packageProductDependencies = (
+				A9A8E6C202D53A916FA5A055 /* MealLabCore */,
+			);
+			productName = DiscoverUITests;
+			productReference = 22CD8B5C3809FF660F8CE046 /* DiscoverUITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CFD737C247F3A87655AF4B66 /* DiscoverUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 553B5638BAC5F306854093E0 /* Build configuration list for PBXNativeTarget "DiscoverUI" */;
+			buildPhases = (
+				F48332041512CCCB93A4A83D /* Sources */,
+				097B85D92DBD57AE1CAD3608 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DiscoverUI;
+			packageProductDependencies = (
+				D4724EA19F044968E4DD0419 /* MealLabCore */,
+			);
+			productName = DiscoverUI;
+			productReference = DC04242A975C45FA7B49C508 /* DiscoverUI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9B6DE0B24A615691BAAC6381 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 0237EB0F0A22BF5D35A7FE65 /* Build configuration list for PBXProject "DiscoverUI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 15C51EEC498A5428585A03B0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				33D31A6173E8EC26E4E92548 /* XCLocalSwiftPackageReference "../00-MealLabCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 30E12B6265BD2F8DB3D187F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CFD737C247F3A87655AF4B66 /* DiscoverUI */,
+				2BE0A8396BC21CCDC325BD1D /* DiscoverUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9493E03247185081682C4BC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				157449405BC079B44E4D6E8F /* DiscoverViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F48332041512CCCB93A4A83D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58F2792009832F048ED18743 /* DiscoverApp.swift in Sources */,
+				92300DD2A38C148F8500C70A /* DiscoverView.swift in Sources */,
+				B64653BFE0FEF80DB01C6E2C /* DiscoverViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1253D9A5E05CD8051F6697AD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CFD737C247F3A87655AF4B66 /* DiscoverUI */;
+			targetProxy = 101E7CBC086D3621BD7053A7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1BB2ACB9CAC7A2092A5B8EA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.discover;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		44F6279C31472188239810FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		490B60E7510F24BBAA459146 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.discoverui.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiscoverUI.app/DiscoverUI";
+			};
+			name = Release;
+		};
+		4EE431AA17C6F149FA0DBE0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		53E80AF6C84EC4436B7BBAA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.discoverui.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiscoverUI.app/DiscoverUI";
+			};
+			name = Debug;
+		};
+		E4FD3A93B11C89CAECB4F1AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.discover;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0237EB0F0A22BF5D35A7FE65 /* Build configuration list for PBXProject "DiscoverUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EE431AA17C6F149FA0DBE0E /* Debug */,
+				44F6279C31472188239810FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		25FAA0594B7DD4A9DDD456C5 /* Build configuration list for PBXNativeTarget "DiscoverUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53E80AF6C84EC4436B7BBAA7 /* Debug */,
+				490B60E7510F24BBAA459146 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		553B5638BAC5F306854093E0 /* Build configuration list for PBXNativeTarget "DiscoverUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4FD3A93B11C89CAECB4F1AE /* Debug */,
+				1BB2ACB9CAC7A2092A5B8EA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		33D31A6173E8EC26E4E92548 /* XCLocalSwiftPackageReference "../00-MealLabCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../00-MealLabCore";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A9A8E6C202D53A916FA5A055 /* MealLabCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MealLabCore;
+		};
+		D4724EA19F044968E4DD0419 /* MealLabCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MealLabCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9B6DE0B24A615691BAAC6381 /* Project object */;
+}

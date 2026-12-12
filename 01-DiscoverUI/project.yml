@@ -1,0 +1,41 @@
+name: DiscoverUI
+options:
+  deploymentTarget:
+    iOS: "27.0"
+packages:
+  MealLabCore:
+    path: ../00-MealLabCore
+targets:
+  DiscoverUI:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    dependencies:
+      - package: MealLabCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.discover
+        SWIFT_VERSION: "6.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "27.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+  DiscoverUITests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: DiscoverUI
+      - package: MealLabCore
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.discoverui.tests
+        SWIFT_VERSION: "6.0"
+schemes:
+  DiscoverUI:
+    build:
+      targets:
+        DiscoverUI: all
+    test:
+      targets: [DiscoverUITests]
