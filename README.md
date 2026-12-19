@@ -12,7 +12,7 @@ A hands-free cooking companion used to relearn modern iOS engineering one concep
 
 Phase 1 teaches three concepts: API boundaries and async networking; SwiftUI composition and state; structured concurrency and cancellation. Setup is part of Sprint 1, not a separate concept-free sprint.
 
-XcodeGen project specs are provided for the two active apps. Generate them with:
+XcodeGen project specs are provided for Modules 01–12. Generate them with:
 
     ./scripts/generate-all.sh
 
@@ -42,6 +42,7 @@ TheMealDB provides a free test key for learning. Its documentation requires a su
 | 1 | 00 | API boundary and networking | Implemented; core builds for iOS and macOS |
 | 2 | 01 | SwiftUI and UI state | Initial app/project generated; source type-checks for iOS |
 | 3 | 02 | Structured concurrency | Initial app/project generated; source type-checks for iOS |
-| 4–14 | 03–99 | See PLAN.md | Planned |
+| 4–13 | 03–12 | Standalone lessons | Built for the iOS simulator SDK |
+| 14 | 99 | Capstone | Planned |
 
-The active app projects have not yet been run in Simulator. The current managed build environment reports an older CoreSimulator service than the installed Xcode 27.2. The source and projects are ready for opening in Xcode after the simulator components are available.
+Building against the simulator SDK checks compilation. Follow the guide in each module to try it, especially for device features such as biometrics, alarms and the camera.
