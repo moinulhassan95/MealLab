@@ -14,5 +14,10 @@ Test success, failure, cancellation, no-enrollment, and changed-biometry paths. 
 ## Acceptance criteria
 Private fields are not shown before successful local authentication. Authentication is not treated as server identity. No private values enter logs. Certificate pinning is an optional threat-model comparison, not a default.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `Security.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Unlock with enrolled biometrics, enter preferences, save and background the app. Check the app switcher and reopen. Test cancellation, failed recognition and missing enrollment. Only the title and status remain visible while locked.
+
+The profile lives in a passcode-protected, device-only Keychain item bound to the current biometric set. Enrollment changes can invalidate it permanently. No separate plaintext file or server identity is involved.
