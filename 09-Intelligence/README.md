@@ -17,5 +17,12 @@ Feed the validator fabricated IDs, missing ingredients, aliases, and a model res
 ## Acceptance criteria
 Every recommendation resolves to a real catalog recipe. A deterministic post-generation check can reject it. The user can use the feature without an eligible model/device.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `Intelligence.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Search for rice with 30 minutes available. Both rice dishes qualify. Exclude soya and only tomato rice remains. Set 15 minutes and neither qualifies.
+
+Dish.catalog is a small offline menu with example times because TheMealDB lacks reliable durations. Query.suggestions sends only candidate IDs and times to Foundation Models. Turn ranking off to compare ordinary matching. Unknown IDs and duplicates are discarded and each returned dish goes through matches again.
+
+Try adding an empty ingredient list or an unfamiliar ingredient. Both are rejected. The alias list is intentionally small. This filter cannot establish allergy safety.
