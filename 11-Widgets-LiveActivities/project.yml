@@ -1,0 +1,43 @@
+name: WidgetsLiveActivities
+options:
+  deploymentTarget:
+    iOS: "27.0"
+packages:
+  MealLabCore:
+    path: ../00-MealLabCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  WidgetsLiveActivities:
+    type: application
+    platform: iOS
+    sources: [Sources, Shared]
+    dependencies:
+      - package: MealLabCore
+      - target: KitchenWidget
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.widgetsliveactivities
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+
+    info:
+      path: Info.plist
+      properties:
+        NSSupportsLiveActivities: true
+        CFBundleURLTypes:
+          - CFBundleURLSchemes: [meallabdinner]
+  KitchenWidget:
+    type: app-extension
+    platform: iOS
+    sources: [Widget, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.widgetsliveactivities.widget
+    info:
+      path: WidgetInfo.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
