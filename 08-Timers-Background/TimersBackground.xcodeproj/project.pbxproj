@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A20B2C4B9C8AEE0C4A00FE6 /* Step.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1177A59EA38FF31B532EF5F3 /* Step.swift */; };
+		5B541A8602136CF31AD4578F /* KitchenWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E14A62828E985F8B7E16C145 /* KitchenWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		67D0F9AE2314251919F4FE77 /* TimersBackgroundApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D54E2A952D20596E3AB40EF /* TimersBackgroundApp.swift */; };
+		6AEF8C436AAEF84548F55010 /* TimerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF266C443BADB1E087F350AC /* TimerWidget.swift */; };
+		6D5D36544FD3E8FA773368AB /* Step.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1177A59EA38FF31B532EF5F3 /* Step.swift */; };
+		EF4676518A692BBF9DC21C13 /* MealLabCore in Frameworks */ = {isa = PBXBuildFile; productRef = F48144B1E486D2901FE5CD0B /* MealLabCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		378CB3C83CC3E394F0F0C514 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 619F277735612024C13BDD29 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4EBA0C1F8EC31E7C0A79C551;
+			remoteInfo = KitchenWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B7885677250C4B47DB74DB8B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5B541A8602136CF31AD4578F /* KitchenWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1177A59EA38FF31B532EF5F3 /* Step.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Step.swift; sourceTree = "<group>"; };
+		1D54E2A952D20596E3AB40EF /* TimersBackgroundApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimersBackgroundApp.swift; sourceTree = "<group>"; };
+		54ECC2A6322DC414E36D9E4E /* TimersBackground.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TimersBackground.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F8FEE5EC52FB34246C8AC4F /* 00-MealLabCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "00-MealLabCore"; path = "../00-MealLabCore"; sourceTree = SOURCE_ROOT; };
+		AF266C443BADB1E087F350AC /* TimerWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerWidget.swift; sourceTree = "<group>"; };
+		E14A62828E985F8B7E16C145 /* KitchenWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = KitchenWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		98554F39D45385D61BD63303 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF4676518A692BBF9DC21C13 /* MealLabCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0929AF0F237B374963969264 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1177A59EA38FF31B532EF5F3 /* Step.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		154E326D069658E273111BCD = {
+			isa = PBXGroup;
+			children = (
+				6C1A6E61C86A55BBA3D3AC34 /* Packages */,
+				0929AF0F237B374963969264 /* Shared */,
+				98D74911315378A7C4761EC7 /* Sources */,
+				FFA039C22D5E337F91B7B113 /* Widget */,
+				6F68D578CA3CDAA7C508EE28 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6C1A6E61C86A55BBA3D3AC34 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				5F8FEE5EC52FB34246C8AC4F /* 00-MealLabCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6F68D578CA3CDAA7C508EE28 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E14A62828E985F8B7E16C145 /* KitchenWidget.appex */,
+				54ECC2A6322DC414E36D9E4E /* TimersBackground.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		98D74911315378A7C4761EC7 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1D54E2A952D20596E3AB40EF /* TimersBackgroundApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		FFA039C22D5E337F91B7B113 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				AF266C443BADB1E087F350AC /* TimerWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4EBA0C1F8EC31E7C0A79C551 /* KitchenWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0524382FCA838428D55D41E7 /* Build configuration list for PBXNativeTarget "KitchenWidget" */;
+			buildPhases = (
+				42D0DFEEC41BE9C02E85FA67 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KitchenWidget;
+			packageProductDependencies = (
+			);
+			productName = KitchenWidget;
+			productReference = E14A62828E985F8B7E16C145 /* KitchenWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		69FF1C3E1C634576BC5DDA1C /* TimersBackground */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CECEF79BA6893F1D27E7265C /* Build configuration list for PBXNativeTarget "TimersBackground" */;
+			buildPhases = (
+				B4E2501FD54094F11D61DFDE /* Sources */,
+				98554F39D45385D61BD63303 /* Frameworks */,
+				B7885677250C4B47DB74DB8B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				21B4F2D289E6C5471DA2DFF6 /* PBXTargetDependency */,
+			);
+			name = TimersBackground;
+			packageProductDependencies = (
+				F48144B1E486D2901FE5CD0B /* MealLabCore */,
+			);
+			productName = TimersBackground;
+			productReference = 54ECC2A6322DC414E36D9E4E /* TimersBackground.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		619F277735612024C13BDD29 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 89219A7069A0280A9FA3E8B5 /* Build configuration list for PBXProject "TimersBackground" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 154E326D069658E273111BCD;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				380765589D0EF43ED7835D94 /* XCLocalSwiftPackageReference "../00-MealLabCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6F68D578CA3CDAA7C508EE28 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69FF1C3E1C634576BC5DDA1C /* TimersBackground */,
+				4EBA0C1F8EC31E7C0A79C551 /* KitchenWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		42D0DFEEC41BE9C02E85FA67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D5D36544FD3E8FA773368AB /* Step.swift in Sources */,
+				6AEF8C436AAEF84548F55010 /* TimerWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4E2501FD54094F11D61DFDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A20B2C4B9C8AEE0C4A00FE6 /* Step.swift in Sources */,
+				67D0F9AE2314251919F4FE77 /* TimersBackgroundApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		21B4F2D289E6C5471DA2DFF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4EBA0C1F8EC31E7C0A79C551 /* KitchenWidget */;
+			targetProxy = 378CB3C83CC3E394F0F0C514 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		299E016DB6B65EBD0D06A226 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.timersbackground;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		74950BC0E9CEC933CF487210 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = WidgetInfo.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.timersbackground.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		761A04B48FE686C6D6BD1B2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.timersbackground;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		91BD8E4B349350C350BD3D86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = WidgetInfo.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moinulhassan.meallab.timersbackground.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A906A9DC646328A45512FD9B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F3C2C61B268C0D5D74CF49F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0524382FCA838428D55D41E7 /* Build configuration list for PBXNativeTarget "KitchenWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74950BC0E9CEC933CF487210 /* Debug */,
+				91BD8E4B349350C350BD3D86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		89219A7069A0280A9FA3E8B5 /* Build configuration list for PBXProject "TimersBackground" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3C2C61B268C0D5D74CF49F7 /* Debug */,
+				A906A9DC646328A45512FD9B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CECEF79BA6893F1D27E7265C /* Build configuration list for PBXNativeTarget "TimersBackground" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				299E016DB6B65EBD0D06A226 /* Debug */,
+				761A04B48FE686C6D6BD1B2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		380765589D0EF43ED7835D94 /* XCLocalSwiftPackageReference "../00-MealLabCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../00-MealLabCore";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F48144B1E486D2901FE5CD0B /* MealLabCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MealLabCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 619F277735612024C13BDD29 /* Project object */;
+}
