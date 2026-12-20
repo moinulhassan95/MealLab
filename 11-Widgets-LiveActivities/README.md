@@ -14,5 +14,12 @@ Start an action from a widget while the app is closed; update/cancel a timer; te
 ## Acceptance criteria
 Widgets present useful stale-safe information, actions route to the right app state, and cross-process writes are coordinated.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `WidgetsLiveActivities.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Add Tonight’s meal to the Home Screen. Close the app and tap the card or run the Tonight’s recipe shortcut. Both should open tomato toast. Go back, start a timer, lock the phone, then add a minute and end it.
+
+Dinner is a fixed teaching recipe compiled into both targets. The widget never reads app defaults or writes meal data. The shortcut runs in the app. Only the app changes the Live Activity through ActivityKit.
+
+The system counts down to the published date. At zero the display can remain until dismissed. Use Module 08 for an audible alarm. Check Live Activities permissions on a device.
