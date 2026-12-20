@@ -14,5 +14,10 @@ Add servings and meal slots after the initial schema; write and run a migration 
 ## Acceptance criteria
 Saved data survives relaunch, offline snapshots open without network, and the migration is documented with its before/after model shape.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `DataStorage.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Save the casserole, open it and add a meal and ingredient. Edit servings, quit and reopen offline. Images remain URLs. Swipe plan or shopping rows to delete.
+
+V1 stored a day and a relationship to a card. V2 retains both and defaults existing meals to one serving at Dinner. Shopping items are new. SwiftData uses Application Support. Only the favorites filter uses AppStorage.
