@@ -1,0 +1,45 @@
+name: TimersBackground
+options:
+  deploymentTarget:
+    iOS: "27.0"
+packages:
+  MealLabCore:
+    path: ../00-MealLabCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  TimersBackground:
+    type: application
+    platform: iOS
+    sources: [Sources, Shared]
+    dependencies:
+      - package: MealLabCore
+      - target: KitchenWidget
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.timersbackground
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+
+    info:
+      path: Info.plist
+      properties:
+        NSAlarmKitUsageDescription: Alert you when your rice timer ends
+        NSSupportsLiveActivities: true
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [com.moinulhassan.meallab.timersbackground.refresh]
+        UILaunchScreen: {}
+  KitchenWidget:
+    type: app-extension
+    platform: iOS
+    sources: [Widget, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.timersbackground.widget
+    info:
+      path: WidgetInfo.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension

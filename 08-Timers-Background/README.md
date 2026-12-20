@@ -14,5 +14,10 @@ Test denied alarm permission, app termination, interrupted downloads, duplicate 
 ## Acceptance criteria
 An alarm does not rely on a background task remaining alive. Deferrable work tolerates delay; downloads can resume or fail clearly; limitations are documented by OS.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `TimersBackground.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Start a rice timer and check the Lock Screen. Replacing it cancels the old alarm first. Test denial, cancellation and termination on device. AlarmKit owns the alert. ActivityKit renders its countdown.
+
+Download the sample photo, background the app and reopen offline. The session reconnects by identifier. Retry after a failed transfer or force quit. Request a meal idea separately. iOS may defer or skip this refresh.
