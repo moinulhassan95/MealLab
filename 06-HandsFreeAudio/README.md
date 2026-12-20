@@ -14,5 +14,10 @@ Test partial/ambiguous recognition, backgrounding, audio interruptions, denied p
 ## Acceptance criteria
 Voice mode starts only by user action, clearly indicates listening, handles cancellation and permission failures, and always has touch controls. Physical-device checks are documented.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `HandsFreeAudio.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Tap Repeat to hear the current step. Tap Listen for one English command. Test Next, Repeat, Pause and Start Timer, then deny microphone access and use the same touch actions. The one-minute display is foreground only.
+
+Check audio routing, interruption, backgrounding and VoiceOver on a phone. This example uses SFSpeechRecognizer, which may require network access. Only final transcripts trigger commands.
