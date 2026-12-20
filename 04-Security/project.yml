@@ -1,0 +1,24 @@
+name: Security
+options:
+  deploymentTarget:
+    iOS: "27.0"
+packages:
+  MealLabCore:
+    path: ../00-MealLabCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  Security:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: MealLabCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.security
+        PRODUCT_MODULE_NAME: ProfileSecurity
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSFaceIDUsageDescription: Unlock your private cooking preferences
