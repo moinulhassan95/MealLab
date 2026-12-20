@@ -5,7 +5,7 @@ A hands-free cooking companion used to relearn modern iOS engineering one concep
 ## Start here
 
 1. Read [PLAN.md](PLAN.md) for the product scope and sprint/concept map.
-2. Read a module README before opening its code. Each module has its own learning guide.
+2. Keep the numbered folders together so Xcode can find the shared MealLabCore package.
 3. Start with [Module 00 — MealLabCore](00-MealLabCore/README.md), then [Module 01 — Discover UI](01-DiscoverUI/README.md), then [Module 02 — Concurrency](02-Concurrency/README.md).
 
 ## Phase 1
