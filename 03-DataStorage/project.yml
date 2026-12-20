@@ -1,0 +1,22 @@
+name: DataStorage
+options:
+  deploymentTarget:
+    iOS: "27.0"
+packages:
+  MealLabCore:
+    path: ../00-MealLabCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  DataStorage:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: MealLabCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.datastorage
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
