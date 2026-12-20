@@ -14,5 +14,10 @@ Round-trip a recipe, reject a tampered ciphertext, rotate a key, and document ho
 ## Acceptance criteria
 No custom cryptographic algorithm is written. The README states key lifecycle, recovery limits, supported API availability, and which threat the design does not address.
 
-## What I learned
-_To be updated during implementation._
+## Run and check
+
+Open `Encryption.xcodeproj` in Xcode with the iOS 27 SDK. The app uses the sibling MealLabCore package.
+
+Enter a card, save, relaunch and open it. Each save rotates the AES-GCM key. The app verifies any existing card, stores a fresh key in the unlocked-device Keychain, atomically replaces the packet and requests deletion of the old key. A crash can leave an unused key.
+
+Modify a ciphertext byte in a test copy to check rejection. A lost key or device cannot be recovered from the file alone. This protects stored bytes, not an open editor. CryptoKit is available on this target. Recipient sharing is a separate stretch exercise.
