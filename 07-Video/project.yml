@@ -1,0 +1,28 @@
+name: Video
+options:
+  deploymentTarget:
+    iOS: "27.0"
+packages:
+  MealLabCore:
+    path: ../00-MealLabCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  Video:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: MealLabCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moinulhassan.meallab.video
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
